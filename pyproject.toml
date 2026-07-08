@@ -1,0 +1,12 @@
+[project]
+name = "volatility-gui"
+version = "0.1.0"
+description = "Planning scaffold and command grouping services for a Volatility3 GUI."
+requires-python = ">=3.10"
+
+[project.scripts]
+volatility-gui-groups = "volatility_gui.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
